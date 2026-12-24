@@ -1,11 +1,16 @@
 name: Génération de la recette
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * 1'
   push:
     paths:
       - sources/**
       - recette.yml
       - .github/workflows/build.yml
+concurrency:
+  group: recette-${{ github.ref }}
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -13,10 +18,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/checkout@v4
         with:
           repository: francois-vallin/cuisine-commune
-          ref: 4eeb3f60905b987dfd526bbd2076fb1b94198a44
+          ref: main
           path: .cuisine-commune
           persist-credentials: false
       - run: python3 .cuisine-commune/scripts/build.py sources/recette.md recette-complete.md
