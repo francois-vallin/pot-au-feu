@@ -1,6 +1,8 @@
 # Pot-au-feu
 
-Pour 6 à 8 personnes.
+**Portions :** {{ var:portions }} personnes
+
+**Marinade :** {{ var:marinade }} · **Cuisson :** {{ var:cuisson }} · **Repos :** {{ var:repos }}
 
 {{ include:local:ingredients.md }}
 
