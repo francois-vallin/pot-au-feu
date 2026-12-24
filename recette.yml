@@ -1,0 +1,5 @@
+nom: pot-au-feu
+bibliotheque: francois-vallin/cuisine-commune
+revision: 4eeb3f60905b987dfd526bbd2076fb1b94198a44
+source: sources/recette.md
+sortie: recette-complete.md
