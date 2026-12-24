@@ -8,6 +8,8 @@
 
 {{ include:techniques/mijotage.md }}
 
+{{ include:techniques/foyer.md }}
+
 {{ include:energie/bois.md }}
 
 {{ include:energie/charbon.md }}
