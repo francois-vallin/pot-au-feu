@@ -83,3 +83,5 @@ Ajouter carottes, navets et céleri 1 heure avant la fin. Ajouter les poireaux 3
 ### Finaliser
 
 Laisser reposer 20 min hors du feu. Dégraisser si nécessaire, filtrer le bouillon et rectifier l’assaisonnement. Servir bouillon, viandes et légumes séparément.
+
+[Consulter les variantes par appareil, énergie et récipient](variantes/README.md).

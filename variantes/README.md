@@ -1,0 +1,17 @@
+# Variantes de cuisson
+
+- [Fonte · cuisiniere · bois](fonte-cuisiniere-bois.md)
+- [Fonte · cuisiniere · charbon-mineral](fonte-cuisiniere-charbon-mineral.md)
+- [Fonte · four · bois](fonte-four-bois.md)
+- [Fonte · four · charbon-mineral](fonte-four-charbon-mineral.md)
+- [Fonte · four · gaz](fonte-four-gaz.md)
+- [Fonte · four · electricite](fonte-four-electricite.md)
+- [Fonte · cheminee · bois](fonte-cheminee-bois.md)
+- [Inox · cuisiniere · bois](inox-cuisiniere-bois.md)
+- [Inox · cuisiniere · charbon-mineral](inox-cuisiniere-charbon-mineral.md)
+- [Inox · cuisiniere · gaz](inox-cuisiniere-gaz.md)
+- [Inox · cuisiniere · electricite](inox-cuisiniere-electricite.md)
+- [Inox · four · bois](inox-four-bois.md)
+- [Inox · four · charbon-mineral](inox-four-charbon-mineral.md)
+- [Inox · four · gaz](inox-four-gaz.md)
+- [Inox · four · electricite](inox-four-electricite.md)
