@@ -1,24 +1,20 @@
 ## Préparation
 
-### 1. Préparer le feu
-
-{{ include:techniques/foyer.md }}
-
-### 2. Construire le bouillon
+### Construire le bouillon
 
 1. Couvrir les viandes d’eau froide dans la cocotte.
 2. Monter lentement au frémissement ; écumer soigneusement.
 3. Ajouter oignons, bouquet garni, sel modéré et poivre.
-4. Déplacer la cocotte vers la zone douce et couvrir partiellement.
+4. Réduire la chaleur et couvrir partiellement.
 
-### 3. Piloter l’extraction
+### Piloter l’extraction
 
-Maintenir {{ var:cuisson }} de frémissement très discret. Le bouillon ne doit jamais bouillir fort : un mouvement lent préserve sa clarté et la texture des viandes. Ajuster les braises par petites quantités.
+Maintenir {{ var:cuisson }} de frémissement très discret. Le bouillon ne doit jamais bouillir fort : un mouvement lent préserve sa clarté et la texture des viandes. Ajuster la chaleur selon l'appareil choisi.
 
-### 4. Ajouter la garniture
+### Ajouter la garniture
 
 Ajouter carottes, navets et céleri 1 heure avant la fin. Ajouter les poireaux 30 à 40 minutes avant le service. Cuire les os à moelle à part ou dans le bouillon pendant les 20 dernières minutes.
 
-### 5. Finaliser
+### Finaliser
 
 Laisser reposer {{ var:repos }} hors du feu. Dégraisser si nécessaire, filtrer le bouillon et rectifier l’assaisonnement. Servir bouillon, viandes et légumes séparément.
