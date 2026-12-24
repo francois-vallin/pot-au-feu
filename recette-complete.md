@@ -1,44 +1,56 @@
 # POT-AU-FEU
 
-> Dossier de production gastronomique · cuisson lente au bois ou au charbon
+# Nomenclature des ingrédients — 6 à 8 personnes
 
-## Objet
+## Viandes
 
-Ce dépôt documente la réalisation d’un pot-au-feu de service pour 6 à 8 convives. La recette est conçue comme une opération de cuisine lente : la qualité du bouillon dépend de la sélection des pièces, de la maîtrise de l’extraction et d’une chauffe stable.
+- 1 kg de plat de côtes ou de macreuse ;
+- 800 g de gîte ou de jarret ;
+- 2 os à moelle, facultatifs.
 
-## Périmètre de livraison
+## Légumes et aromates
 
-| Élément | Spécification |
-| --- | --- |
-| Production | Pot-au-feu, bouillon clair, viandes et légumes |
-| Durée | 4 h 30 à 6 h, repos inclus |
-| Énergie | Cuisinière à bois ou foyer au charbon |
-| Service | Bouillon filtré, garniture chaude, condiments à table |
+- 6 carottes ;
+- 4 poireaux ;
+- 4 navets ;
+- 1/2 céleri-rave ;
+- 2 oignons, dont un piqué de 3 clous de girofle ;
+- 1 bouquet garni ;
+- gros sel et grains de poivre.
 
-## Feuille de route
+## Service
 
-1. Préparer les matières premières et démarrer un lit de braises régulier.
-2. Porter l’eau froide et les viandes à un frémissement lent ; écumer avec méthode.
-3. Maintenir une cuisson discrète, sans ébullition agressive.
-4. Ajouter les légumes selon leur temps de cuisson.
-5. Laisser reposer, filtrer le bouillon et organiser le service.
+- cornichons, moutarde forte et fleur de sel ;
+- pain de campagne ou pommes de terre vapeur.
 
-Consulter les [ingrédients](ingredients.md) et le [protocole opératoire](instructions.md).
+## Combustible
 
-## Indicateurs de qualité
+Prévoir bois sec non traité ou charbon de bois alimentaire permettant de maintenir des braises régulières pendant 5 heures.
 
-- Bouillon limpide, aromatique et non gras en surface ;
-- viandes tendres, qui conservent leur tenue ;
-- légumes cuits sans se déliter ;
-- feu stable : la cocotte frémit, elle ne mène pas une démonstration de puissance.
+# Protocole opératoire — pot-au-feu
 
-## Sécurité
+## 1. Initialiser la chauffe
 
-Les consignes du fabricant de l’appareil prévalent. Utiliser du bois sec non traité ou du charbon alimentaire, ventiler le lieu et ne jamais employer de charbon dans un espace clos.
+Obtenir des braises stables avant de poser la cocotte. Prévoir une zone chaude pour le départ et une zone douce pour l’extraction longue.
 
-## Licence
+## 2. Construire le bouillon
 
-Le contenu est proposé sous [CC BY 4.0](LICENSE) : partage et adaptation autorisés avec attribution.
+1. Couvrir les viandes d’eau froide dans la cocotte.
+2. Monter lentement au frémissement ; écumer soigneusement.
+3. Ajouter oignons, bouquet garni, sel modéré et poivre.
+4. Déplacer la cocotte vers la zone douce et couvrir partiellement.
+
+## 3. Piloter l’extraction
+
+Maintenir 3 heures de frémissement très discret. Le bouillon ne doit jamais bouillir fort : un mouvement lent préserve sa clarté et la texture des viandes. Ajuster les braises par petites quantités.
+
+## 4. Ajouter la garniture
+
+Ajouter carottes, navets et céleri 1 heure avant la fin. Ajouter les poireaux 30 à 40 minutes avant le service. Cuire les os à moelle à part ou dans le bouillon pendant les 20 dernières minutes.
+
+## 5. Finaliser
+
+Laisser reposer 20 minutes hors du feu. Dégraisser si nécessaire, filtrer le bouillon et rectifier l’assaisonnement. Servir bouillon, viandes et légumes séparément : chaque composant mérite son propre moment de gloire.
 
 ## Techniques communes
 
