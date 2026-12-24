@@ -1,4 +1,4 @@
-## Ingrédients — 6 à 8 personnes
+## Ingrédients
 
 ### Viandes
 
@@ -21,6 +21,6 @@
 - cornichons, moutarde forte et fleur de sel ;
 - pain de campagne ou pommes de terre vapeur.
 
-### Combustible
+## Matériel et combustible
 
 Prévoir bois sec non traité ou charbon de bois alimentaire permettant de maintenir des braises régulières pendant 5 heures.
