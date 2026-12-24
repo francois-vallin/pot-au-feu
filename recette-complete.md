@@ -82,6 +82,10 @@ Ajouter carottes, navets et céleri 1 heure avant la fin. Ajouter les poireaux 3
 
 ### Finaliser
 
-Laisser reposer 20 min hors du feu. Dégraisser si nécessaire, filtrer le bouillon et rectifier l’assaisonnement. Servir bouillon, viandes et légumes séparément.
+Laisser reposer 20 min hors du feu avant de servir. Dégraisser si nécessaire, filtrer le bouillon et rectifier l’assaisonnement. Servir bouillon, viandes et légumes séparément.
+
+## Conservation et réchauffage
+
+Répartir rapidement les restes en petites portions dans des récipients propres. Réfrigérer dans les deux heures suivant la cuisson, à 4 °C maximum, et consommer dans les trois jours. Réchauffer uniquement la portion nécessaire jusqu'à ce qu'elle soit bien chaude à cœur (au moins 74 °C). Ne pas laisser refroidir une grande cocotte pendant toute la nuit à température ambiante.
 
 [Consulter les variantes par appareil, énergie et récipient](variantes/README.md).
