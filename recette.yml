@@ -4,3 +4,9 @@ revision: main
 revision_effective: cuisine-commune.lock
 source: sources/recette.md
 sortie: recette-complete.md
+portions: 6 à 8
+marinade: Aucune
+cuisson: 3 h
+repos: 20 min
+aliment_saisie: 
+apres_saisie: 
