@@ -2,7 +2,7 @@
 
 ## 1. Initialiser la chauffe
 
-Obtenir des braises stables avant de poser la cocotte. Prévoir une zone chaude pour le départ et une zone douce pour l’extraction longue.
+{{ include:techniques/foyer.md }}
 
 ## 2. Construire le bouillon
 
