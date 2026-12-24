@@ -21,6 +21,7 @@
 - cornichons, moutarde forte et fleur de sel ;
 - pain de campagne ou pommes de terre vapeur.
 
-## Matériel et combustible
+## Matériel
 
-Prévoir bois sec non traité ou charbon de bois alimentaire permettant de maintenir des braises régulières pendant 5 heures.
+- Cocotte en fonte ou récipient inox avec couvercle, selon le mode de cuisson.
+- Couteau, planche, cuillère et ustensiles adaptés à la chaleur.
