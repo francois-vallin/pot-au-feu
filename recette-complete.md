@@ -1,6 +1,8 @@
 # Pot-au-feu
 
-Pour 6 à 8 personnes.
+**Portions :** 6 à 8 personnes
+
+**Marinade :** Aucune · **Cuisson :** 3 h · **Repos :** 20 min
 
 ## Ingrédients — 6 à 8 personnes
 
