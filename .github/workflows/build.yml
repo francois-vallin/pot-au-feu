@@ -6,6 +6,8 @@ on:
   push:
     paths:
       - sources/**
+      - ingredients.md
+      - instructions.md
       - recette.yml
       - .github/workflows/build.yml
 concurrency:
@@ -15,23 +17,4 @@ permissions:
   contents: write
 jobs:
   build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/checkout@v4
-        with:
-          repository: francois-vallin/cuisine-commune
-          ref: main
-          path: .cuisine-commune
-          persist-credentials: false
-      - run: python3 .cuisine-commune/scripts/build.py sources/recette.md recette-complete.md
-      - run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add recette-complete.md
-          if ! git diff --cached --quiet; then
-            git commit -m "Générer la recette complète"
-            git push
-          fi
+    uses: francois-vallin/cuisine-commune/.github/workflows/build-recette.yml@main
