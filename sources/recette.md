@@ -6,10 +6,7 @@
 
 {{ include:local:ingredients.md }}
 
+{{ include:cuisson/mijotage.md }}
+
 {{ include:local:instructions.md }}
 
-## Sécurité du foyer
-
-{{ include:energie/bois.md }}
-
-{{ include:energie/charbon.md }}
