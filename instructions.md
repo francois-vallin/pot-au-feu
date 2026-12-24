@@ -17,4 +17,8 @@ Ajouter carottes, navets et céleri 1 heure avant la fin. Ajouter les poireaux 3
 
 ### Finaliser
 
-Laisser reposer {{ var:repos }} hors du feu. Dégraisser si nécessaire, filtrer le bouillon et rectifier l’assaisonnement. Servir bouillon, viandes et légumes séparément.
+{{ include:techniques/repos-parametre.md }} Dégraisser si nécessaire, filtrer le bouillon et rectifier l’assaisonnement. Servir bouillon, viandes et légumes séparément.
+
+## Conservation et réchauffage
+
+{{ include:securite/conservation.md }}
