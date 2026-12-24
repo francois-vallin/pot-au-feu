@@ -1,6 +1,6 @@
 ## Préparation
 
-### 1. Initialiser la chauffe
+### 1. Préparer le feu
 
 {{ include:techniques/foyer.md }}
 
@@ -13,7 +13,7 @@
 
 ### 3. Piloter l’extraction
 
-Maintenir 3 heures de frémissement très discret. Le bouillon ne doit jamais bouillir fort : un mouvement lent préserve sa clarté et la texture des viandes. Ajuster les braises par petites quantités.
+Maintenir {{ var:cuisson }} de frémissement très discret. Le bouillon ne doit jamais bouillir fort : un mouvement lent préserve sa clarté et la texture des viandes. Ajuster les braises par petites quantités.
 
 ### 4. Ajouter la garniture
 
@@ -21,4 +21,4 @@ Ajouter carottes, navets et céleri 1 heure avant la fin. Ajouter les poireaux 3
 
 ### 5. Finaliser
 
-Laisser reposer 20 minutes hors du feu. Dégraisser si nécessaire, filtrer le bouillon et rectifier l’assaisonnement. Servir bouillon, viandes et légumes séparément.
+Laisser reposer {{ var:repos }} hors du feu. Dégraisser si nécessaire, filtrer le bouillon et rectifier l’assaisonnement. Servir bouillon, viandes et légumes séparément.
