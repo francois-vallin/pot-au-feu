@@ -31,7 +31,8 @@ Prévoir bois sec non traité ou charbon de bois alimentaire permettant de maint
 
 ## 1. Initialiser la chauffe
 
-Obtenir des braises stables avant de poser la cocotte. Prévoir une zone chaude pour le départ et une zone douce pour l’extraction longue.
+Obtenir des braises stables avant de poser la cocotte. Prévoir une zone chaude pour la saisie ou le départ de cuisson et une zone douce pour le mijotage. Ajuster le combustible par petites quantités.
+Sur une cuisinière à bois, la plaque la plus éloignée du foyer sert généralement au mijotage. Préparer une réserve de combustible et éviter de poser la cocotte sur un feu instable ou chargé de fumée.
 
 ## 2. Construire le bouillon
 
@@ -56,8 +57,6 @@ Laisser reposer 20 minutes hors du feu. Dégraisser si nécessaire, filtrer le b
 
 Maintenir un très léger frémissement, sans ébullition violente. Adapter la durée à la recette et à la tendreté de la viande.
 
-Obtenir des braises stables avant de poser la cocotte. Prévoir une zone chaude pour la saisie ou le départ de cuisson et une zone douce pour le mijotage. Ajuster le combustible par petites quantités.
+Utiliser du bois sec non traité. Stabiliser le foyer et ajuster la chauffe.
 
-Utiliser du bois sec non traité dans un appareil prévu pour cet usage. Stabiliser le foyer et ajuster la chauffe en respectant les consignes du fabricant.
-
-Utiliser du charbon adapté à la cuisson dans un appareil prévu à cet effet. Ne jamais utiliser un barbecue ou brasero au charbon dans un espace clos. Respecter les consignes de ventilation et du fabricant.
+Utiliser du charbon adapté à la cuisson.
