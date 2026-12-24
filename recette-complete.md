@@ -4,7 +4,7 @@
 
 **Marinade :** Aucune · **Cuisson :** 3 h · **Repos :** 20 min
 
-## Ingrédients — 6 à 8 personnes
+## Ingrédients
 
 ### Viandes
 
@@ -27,13 +27,13 @@
 - cornichons, moutarde forte et fleur de sel ;
 - pain de campagne ou pommes de terre vapeur.
 
-### Combustible
+## Matériel et combustible
 
 Prévoir bois sec non traité ou charbon de bois alimentaire permettant de maintenir des braises régulières pendant 5 heures.
 
 ## Préparation
 
-### 1. Initialiser la chauffe
+### 1. Préparer le feu
 
 Obtenir des braises stables avant de poser la cocotte. Prévoir une zone chaude pour la saisie ou le départ de cuisson et une zone douce pour le mijotage. Ajuster le combustible par petites quantités.
 Sur une cuisinière à bois, la plaque la plus éloignée du foyer sert généralement au mijotage. Préparer une réserve de combustible et éviter de poser la cocotte sur un feu instable ou chargé de fumée.
@@ -47,7 +47,7 @@ Sur une cuisinière à bois, la plaque la plus éloignée du foyer sert généra
 
 ### 3. Piloter l’extraction
 
-Maintenir 3 heures de frémissement très discret. Le bouillon ne doit jamais bouillir fort : un mouvement lent préserve sa clarté et la texture des viandes. Ajuster les braises par petites quantités.
+Maintenir 3 h de frémissement très discret. Le bouillon ne doit jamais bouillir fort : un mouvement lent préserve sa clarté et la texture des viandes. Ajuster les braises par petites quantités.
 
 ### 4. Ajouter la garniture
 
@@ -55,7 +55,7 @@ Ajouter carottes, navets et céleri 1 heure avant la fin. Ajouter les poireaux 3
 
 ### 5. Finaliser
 
-Laisser reposer 20 minutes hors du feu. Dégraisser si nécessaire, filtrer le bouillon et rectifier l’assaisonnement. Servir bouillon, viandes et légumes séparément.
+Laisser reposer 20 min hors du feu. Dégraisser si nécessaire, filtrer le bouillon et rectifier l’assaisonnement. Servir bouillon, viandes et légumes séparément.
 
 ## Sécurité du foyer
 
