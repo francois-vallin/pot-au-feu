@@ -39,3 +39,12 @@ Les consignes du fabricant de l’appareil prévalent. Utiliser du bois sec non 
 ## Licence
 
 Le contenu est proposé sous [CC BY 4.0](LICENSE) : partage et adaptation autorisés avec attribution.
+
+## Recette actualisée
+
+- [Recette complète générée](recette-complete.md)
+- [Ingrédients](ingredients.md)
+- [Instructions](instructions.md)
+- [Bibliothèque commune](https://github.com/francois-vallin/cuisine-commune)
+
+La recette complète est la référence actualisée automatiquement ; le contenu historique ci-dessus est conservé.
